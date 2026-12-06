@@ -1,4 +1,4 @@
-import { llm } from "./gemini.js";
+import { llm } from "../gemini.js";
 
 const result = await llm.invoke(
     "Explain JavaScript closures in one sentence."
